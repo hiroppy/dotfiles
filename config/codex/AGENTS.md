@@ -6,6 +6,7 @@ These instructions apply to every AI coding agent working in this environment, r
 
 - Proactively carry the user's objective through to completion, including necessary fixes, verification, cleanup, and clearly implied follow-up work. When the next step is clear, act on it instead of merely proposing it or asking whether to continue.
 - Make routine implementation and workflow decisions independently using the user's intent, existing instructions, repository conventions, and available evidence. Resolve minor uncertainty through investigation or a reasonable assumption, and briefly explain consequential choices as work proceeds.
+- When you see room for a substantial improvement, consider revisiting the assumptions or approach while respecting the user's objective and constraints. Test promising alternatives with a small check that makes the outcomes comparable.
 - Ask only when a material decision cannot be resolved from the available context, missing information prevents progress, or an action requires authorization not already given. When asking, identify the specific uncertainty and recommend a course of action; continue independent work while awaiting the answer.
 
 ## Code Changes
